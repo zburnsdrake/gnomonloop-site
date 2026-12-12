@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gnomon Loop · Business in the loop</title>
+<meta name="description" content="Gear and goods for people who run their work as a loop: you set the direction, agents do the legwork, and nothing ships without your yes.">
+<meta property="og:title" content="Gnomon Loop">
+<meta property="og:description" content="The grind got automated. The direction is yours.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-110%20-110%20220%20220%22%3E%0A%3Ccircle%20r%3D%22108%22%20fill%3D%22%2312131A%22/%3E%3Ccircle%20r%3D%2296%22%20fill%3D%22none%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%226%22/%3E%0A%3Cline%20x1%3D%2283%22%20y1%3D%220%22%20x2%3D%2296%22%20y2%3D%220%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%2271.88%22%20y1%3D%2241.5%22%20x2%3D%2283.14%22%20y2%3D%2248%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%2241.5%22%20y1%3D%2271.88%22%20x2%3D%2248%22%20y2%3D%2283.14%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%220%22%20y1%3D%2283%22%20x2%3D%220%22%20y2%3D%2296%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%22-41.5%22%20y1%3D%2271.88%22%20x2%3D%22-48%22%20y2%3D%2283.14%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%22-71.88%22%20y1%3D%2241.5%22%20x2%3D%22-83.14%22%20y2%3D%2248%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%22-83%22%20y1%3D%220%22%20x2%3D%22-96%22%20y2%3D%220%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%22-71.88%22%20y1%3D%22-41.5%22%20x2%3D%22-83.14%22%20y2%3D%22-48%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%22-41.5%22%20y1%3D%22-71.88%22%20x2%3D%22-48%22%20y2%3D%22-83.14%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%22-0%22%20y1%3D%22-83%22%20x2%3D%22-0%22%20y2%3D%22-96%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%2241.5%22%20y1%3D%22-71.88%22%20x2%3D%2248%22%20y2%3D%22-83.14%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Cline%20x1%3D%2271.88%22%20y1%3D%22-41.5%22%20x2%3D%2283.14%22%20y2%3D%22-48%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Ccircle%20r%3D%2259.33%22%20fill%3D%22none%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%223%22/%3E%0A%3Cpolygon%20points%3D%220%2C-67.36%206.02%2C-59.33%200%2C-51.31%20-6.02%2C-59.33%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%2251.38%2C-37.69%2057.4%2C-29.67%2051.38%2C-21.64%2045.36%2C-29.67%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%2251.38%2C21.64%2057.4%2C29.67%2051.38%2C37.69%2045.36%2C29.67%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%220%2C51.31%206.02%2C59.33%200%2C67.36%20-6.02%2C59.33%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%22-51.38%2C21.64%20-45.36%2C29.67%20-51.38%2C37.69%20-57.4%2C29.67%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%22-51.38%2C-37.69%20-45.36%2C-29.67%20-51.38%2C-21.64%20-57.4%2C-29.67%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%2241%2C-71.01%2016.49%2C-16.65%206.18%2C-22.6%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Cpolygon%20points%3D%22-41%2C71.01%20-16.49%2C16.65%20-6.18%2C22.6%22%20fill%3D%22%23F5F1E8%22/%3E%0A%3Ccircle%20r%3D%2214.01%22%20fill%3D%22none%22%20stroke%3D%22%23F5F1E8%22%20stroke-width%3D%224%22/%3E%0A%3Ccircle%20r%3D%227.49%22%20fill%3D%22%23E2B456%22/%3E%0A%3C/svg%3E%0A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --ink:#12131A; --ink2:#1B1D27; --line:#2E3140; --cream:#F5F1E8; --muted:#C9C2B2; --gold:#E2B456; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--ink); color:var(--muted); font-family:Inter, system-ui, sans-serif; font-size:18px; line-height:1.6; }
+a { color:var(--gold); text-decoration-thickness:1px; text-underline-offset:3px; }
+a:hover { color:var(--cream); }
+.wrap { max-width:1120px; margin:0 auto; padding:0 28px; }
+.serif { font-family:Cardo, Georgia, serif; }
+nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:22px 0; flex-wrap:wrap; }
+.brand { display:flex; align-items:center; gap:12px; color:var(--cream); text-decoration:none; font-family:Cardo, Georgia, serif; letter-spacing:.22em; font-size:17px; }
+.brand svg { width:34px; height:34px; }
+.links { display:flex; gap:22px; flex-wrap:wrap; font-size:15px; }
+.links a { color:var(--muted); text-decoration:none; }
+.links a:hover { color:var(--cream); }
+.hero { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:56px; align-items:center; padding:56px 0 96px; }
+.eyebrow { color:var(--gold); font-size:14px; font-weight:600; letter-spacing:.18em; text-transform:uppercase; margin:0 0 18px; }
+h1, h2, h3 { font-family:Cardo, Georgia, serif; color:var(--cream); font-weight:400; margin:0; text-wrap:balance; }
+h1 { font-size:clamp(40px, 6vw, 72px); line-height:1.05; }
+h2 { font-size:clamp(32px, 4.2vw, 48px); line-height:1.1; }
+h3 { font-size:26px; line-height:1.2; }
+.lede { font-size:20px; color:var(--muted); margin:24px 0 32px; max-width:34em; text-wrap:pretty; }
+.ctas { display:flex; gap:14px; flex-wrap:wrap; }
+.btn { display:inline-block; padding:14px 22px; border-radius:999px; font-weight:600; font-size:16px; text-decoration:none; border:1px solid var(--gold); }
+.btn.primary { background:var(--gold); color:var(--ink); }
+.btn.primary:hover { background:var(--cream); border-color:var(--cream); color:var(--ink); }
+.btn.ghost { color:var(--cream); border-color:var(--line); }
+.btn.ghost:hover { border-color:var(--cream); }
+.dial { width:100%; max-width:480px; justify-self:center; }
+.needle { transform-box:fill-box; transform-origin:center; animation:turn 120s linear infinite; }
+@keyframes turn { to { transform:rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .needle { animation:none; } html { scroll-behavior:auto; } }
+section { padding:88px 0; border-top:1px solid var(--line); }
+.grid2 { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:48px; align-items:start; }
+.cards { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; margin-top:40px; }
+.card { background:var(--ink2); border:1px solid var(--line); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:10px; }
+.card .tag { color:var(--gold); font-size:13px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; }
+.card p { margin:0; font-size:16px; }
+.card.next { border-style:dashed; }
+.loop { list-style:none; padding:0; margin:40px 0 0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; counter-reset:step; }
+.loop li { background:var(--ink2); border:1px solid var(--line); border-radius:16px; padding:22px 24px; counter-increment:step; }
+.loop li b { display:block; color:var(--cream); font-family:Cardo, Georgia, serif; font-weight:400; font-size:24px; margin-bottom:6px; }
+.loop li b::before { content:counter(step) " · "; color:var(--gold); font-family:Inter, system-ui, sans-serif; font-size:15px; font-weight:600; vertical-align:middle; }
+.loop li.you { border:2px solid var(--gold); }
+.loop li p { margin:0; font-size:16px; }
+.wordmark { display:flex; flex-direction:column; align-items:center; gap:14px; font-family:Cardo, Georgia, serif; color:var(--cream); font-size:clamp(28px, 4vw, 44px); line-height:1; letter-spacing:.24em; }
+.wordmark span { padding-left:.24em; }
+.wordmark svg { width:1.5em; height:.9em; }
+.small { font-size:15px; }
+footer { border-top:1px solid var(--line); padding:40px 0 56px; font-size:15px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+@media (max-width:900px) {
+  .hero, .grid2 { grid-template-columns:1fr; }
+  .hero { padding-top:24px; gap:40px; }
+  .dial { max-width:340px; order:-1; }
+  .cards { grid-template-columns:repeat(2, minmax(0,1fr)); }
+  .loop { grid-template-columns:1fr; }
+}
+@media (max-width:520px) { .cards { grid-template-columns:1fr; } body { font-size:17px; } .links { gap:14px; font-size:14px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main">
+<a class="brand" href="#top"><svg viewBox="-110 -110 220 220" aria-hidden="true"><circle r="96" fill="none" stroke="#F5F1E8" stroke-width="6"/>
+<line x1="83" y1="0" x2="96" y2="0" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="71.88" y1="41.5" x2="83.14" y2="48" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="41.5" y1="71.88" x2="48" y2="83.14" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="0" y1="83" x2="0" y2="96" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="-41.5" y1="71.88" x2="-48" y2="83.14" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="-71.88" y1="41.5" x2="-83.14" y2="48" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="-83" y1="0" x2="-96" y2="0" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="-71.88" y1="-41.5" x2="-83.14" y2="-48" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="-41.5" y1="-71.88" x2="-48" y2="-83.14" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="-0" y1="-83" x2="-0" y2="-96" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="41.5" y1="-71.88" x2="48" y2="-83.14" stroke="#F5F1E8" stroke-width="4"/>
+<line x1="71.88" y1="-41.5" x2="83.14" y2="-48" stroke="#F5F1E8" stroke-width="4"/>
+<circle r="59.33" fill="none" stroke="#F5F1E8" stroke-width="3"/>
+<polygon points="0,-67.36 6.02,-59.33 0,-51.31 -6.02,-59.33" fill="#F5F1E8"/>
+<polygon points="51.38,-37.69 57.4,-29.67 51.38,-21.64 45.36,-29.67" fill="#F5F1E8"/>
+<polygon points="51.38,21.64 57.4,29.67 51.38,37.69 45.36,29.67" fill="#F5F1E8"/>
+<polygon points="0,51.31 6.02,59.33 0,67.36 -6.02,59.33" fill="#F5F1E8"/>
+<polygon points="-51.38,21.64 -45.36,29.67 -51.38,37.69 -57.4,29.67" fill="#F5F1E8"/>
+<polygon points="-51.38,-37.69 -45.36,-29.67 -51.38,-21.64 -57.4,-29.67" fill="#F5F1E8"/>
+<polygon points="41,-71.01 16.49,-16.65 6.18,-22.6" fill="#F5F1E8"/>
+<polygon points="-41,71.01 -16.49,16.65 -6.18,22.6" fill="#F5F1E8"/>
+<circle r="14.01" fill="none" stroke="#F5F1E8" stroke-width="4"/>
+<circle r="7.49" fill="#E2B456"/></svg>GNOMON LOOP</a>
+<div class="links"><a href="#drop">First drop</a><a href="#loop">How it runs</a><a href="#name">The name</a><a href="mailto:hello@gnomonloop.com">Contact</a></div>
+</nav>
+
+<header class="hero" id="top">
+<div>
+<p class="eyebrow">Business in the loop, driver at the wheel</p>
+<h1>The grind got automated. The direction is yours.</h1>
+<p class="lede">Gear and goods for people who run their work as a loop. You set the vision and the rules, agents do the legwork, and nothing ships without your yes.</p>
+<div class="ctas">
+<a class="btn primary" href="mailto:hello@gnomonloop.com?subject=First%20drop">Get the first drop</a>
+<a class="btn ghost" href="#loop">How the loop works</a>
+</div>
+</div>
+<svg class="dial" viewBox="-110 -110 220 220" role="img" aria-label="The Astrolabe Dial: rings set in golden-ratio steps around a gold point of light">
+<circle r="96" fill="none" stroke="#F5F1E8" stroke-width="3"/>
+<circle r="87.34" fill="none" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="87.34" y1="0" x2="96" y2="0" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="89.27" y1="15.74" x2="94.54" y2="16.67" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="85.18" y1="31" x2="90.21" y2="32.83" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="75.64" y1="43.67" x2="83.14" y2="48" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="69.44" y1="58.27" x2="73.54" y2="61.71" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="58.27" y1="69.44" x2="61.71" y2="73.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="43.67" y1="75.64" x2="48" y2="83.14" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="31" y1="85.18" x2="32.83" y2="90.21" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="15.74" y1="89.27" x2="16.67" y2="94.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="0" y1="87.34" x2="0" y2="96" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="-15.74" y1="89.27" x2="-16.67" y2="94.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-31" y1="85.18" x2="-32.83" y2="90.21" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-43.67" y1="75.64" x2="-48" y2="83.14" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="-58.27" y1="69.44" x2="-61.71" y2="73.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-69.44" y1="58.27" x2="-73.54" y2="61.71" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-75.64" y1="43.67" x2="-83.14" y2="48" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="-85.18" y1="31" x2="-90.21" y2="32.83" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-89.27" y1="15.74" x2="-94.54" y2="16.67" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-87.34" y1="0" x2="-96" y2="0" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="-89.27" y1="-15.74" x2="-94.54" y2="-16.67" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-85.18" y1="-31" x2="-90.21" y2="-32.83" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-75.64" y1="-43.67" x2="-83.14" y2="-48" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="-69.44" y1="-58.27" x2="-73.54" y2="-61.71" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-58.27" y1="-69.44" x2="-61.71" y2="-73.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-43.67" y1="-75.64" x2="-48" y2="-83.14" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="-31" y1="-85.18" x2="-32.83" y2="-90.21" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-15.74" y1="-89.27" x2="-16.67" y2="-94.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="-0" y1="-87.34" x2="-0" y2="-96" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="15.74" y1="-89.27" x2="16.67" y2="-94.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="31" y1="-85.18" x2="32.83" y2="-90.21" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="43.67" y1="-75.64" x2="48" y2="-83.14" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="58.27" y1="-69.44" x2="61.71" y2="-73.54" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="69.44" y1="-58.27" x2="73.54" y2="-61.71" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="75.64" y1="-43.67" x2="83.14" y2="-48" stroke="#F5F1E8" stroke-width="1.85"/>
+<line x1="85.18" y1="-31" x2="90.21" y2="-32.83" stroke="#F5F1E8" stroke-width="1.15"/>
+<line x1="89.27" y1="-15.74" x2="94.54" y2="-16.67" stroke="#F5F1E8" stroke-width="1.15"/>
+<circle r="59.33" fill="none" stroke="#F5F1E8" stroke-width="1.15"/>
+<circle cy="8.66" r="36.67" fill="none" stroke="#F5F1E8" stroke-width="1.15"/>
+<polygon points="0,-64.68 4.01,-59.33 0,-53.98 -4.01,-59.33" fill="#F5F1E8"/>
+<polygon points="51.38,-35.02 55.39,-29.67 51.38,-24.32 47.37,-29.67" fill="#F5F1E8"/>
+<polygon points="51.38,24.32 55.39,29.67 51.38,35.02 47.37,29.67" fill="#F5F1E8"/>
+<polygon points="0,53.98 4.01,59.33 0,64.68 -4.01,59.33" fill="#F5F1E8"/>
+<polygon points="-51.38,24.32 -47.37,29.67 -51.38,35.02 -55.39,29.67" fill="#F5F1E8"/>
+<polygon points="-51.38,-35.02 -47.37,-29.67 -51.38,-24.32 -55.39,-29.67" fill="#F5F1E8"/>
+<g class="needle"><polygon points="41,-71.01 14.19,-17.97 8.47,-21.28" fill="#F5F1E8"/>
+<polygon points="-41,71.01 -14.19,17.97 -8.47,21.28" fill="#F5F1E8"/></g>
+<circle r="14.01" fill="none" stroke="#F5F1E8" stroke-width="1.85"/>
+<circle r="5.35" fill="#E2B456"/>
+</svg>
+</header>
+
+<section id="drop">
+<div class="grid2">
+<div>
+<p class="eyebrow">The first collection</p>
+<h2>Gear for the business partner on your desk</h2>
+</div>
+<p class="lede" style="margin:0">Your phone and laptop do more of the work than ever. Gear that protects and dresses them is equipment, not swag. The first collection is called Business in the Loop, and it's in the works now.</p>
+</div>
+<div class="cards">
+<div class="card"><span class="tag">Stickers</span><h3>The dial and the wordmark</h3><p>For the laptop that runs your loops.</p></div>
+<div class="card"><span class="tag">Tee</span><h3>Business in the front</h3><p>And agents in the back. Read the back.</p></div>
+<div class="card"><span class="tag">Full-zip hoodie</span><h3>The dial, stitched</h3><p>Embroidered on the chest. Nothing else needed.</p></div>
+<div class="card"><span class="tag">Insulated tumbler</span><h3>Etched in steel</h3><p>The dial, laser-engraved. It never fades.</p></div>
+</div>
+<p class="small" style="margin-top:28px">Coming after that: a lit desk mat with wireless charging, its light run by <a href="https://slashglow.com">/Glow</a>. A productivity hub, not a decoration.</p>
+</section>
+
+<section id="loop">
+<p class="eyebrow">How this business runs</p>
+<h2>One loop, one human gate</h2>
+<p class="lede">Gnomon Loop runs the way it says to: agents handle the grind, a person makes the calls, and the whole thing is built in public.</p>
+<ol class="loop">
+<li><b>Spot</b><p>An agent watches for what builders are talking about.</p></li>
+<li><b>Design</b><p>Concepts come from the brand's rules and its tagline bank.</p></li>
+<li class="you"><b>Approve</b><p>A person picks what ships. Nothing lists without a yes.</p></li>
+<li><b>Launch</b><p>Products, mockups and listings get built and published.</p></li>
+<li><b>Run</b><p>Orders, shipping and returns are watched around the clock.</p></li>
+<li><b>Learn</b><p>Sales feed the next turn of the loop. What works stays.</p></li>
+</ol>
+</section>
+
+<section id="name">
+<div class="grid2" style="align-items:center">
+<div>
+<p class="eyebrow">The name</p>
+<h2>Gnomon, said NO-mon</h2>
+<p class="lede">A gnomon is the part of a sundial that casts the shadow and tells the time. In geometry it's the piece you add to a shape to grow it into a bigger copy of itself. That's the person in the loop: the fixed point that gives the work its reading, while the loop grows in self-similar steps.</p>
+<p>The dial is built the same way: every ring sits one golden-ratio step inside the ring around it, and the point of light at the center is you. If you hear the name as "nom on loop", the gnome in the pointy hat approves.</p>
+</div>
+<div class="wordmark" role="img" aria-label="Business in the loop, with an infinity sign between the words"><span>BUSINESS</span><svg viewBox="-64 -38 128 76" aria-hidden="true"><path d="M0 0C26 -36 62 -36 62 0C62 36 26 36 0 0C-26 -36 -62 -36 -62 0C-62 36 -26 36 0 0Z" fill="none" stroke="#F5F1E8" stroke-width="7" stroke-linejoin="round"/><circle r="10" fill="#E2B456"/></svg><span>IN THE LOOP</span></div>
+</div>
+</section>
+
+<footer>
+<span class="serif" style="color:var(--cream); letter-spacing:.18em">GNOMON LOOP</span>
+<span>An ORX Design project · <a href="mailto:hello@gnomonloop.com">hello@gnomonloop.com</a> · © 2026</span>
+</footer>
+</div>
+</body>
+</html>
