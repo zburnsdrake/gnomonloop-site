@@ -82,6 +82,12 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
 .card img { display:block; width:100%; height:100%; object-fit:cover; mix-blend-mode:multiply; }
 .card h3 { font-size:21px; margin-top:14px; }
 .card p { margin:2px 0 0; font-size:15px; }
+.card a { display:block; color:inherit; border:0; padding:0; }
+.card a .art img { transition:transform .4s ease; }
+.card a:hover .art img, .card a:focus-visible .art img { transform:scale(1.03); }
+.card a:hover h3, .card a:focus-visible h3 { color:var(--gold); }
+.card a:focus-visible { outline:2px solid var(--gold); outline-offset:6px; border-radius:14px; }
+@media (prefers-reduced-motion: reduce) { .card a .art img { transition:none; } }
 .soon { margin-top:28px; font-size:15px; }
 .soon a { border-bottom:1px solid var(--gold); padding-bottom:2px; }
 .band { margin-top:112px; padding-top:56px; border-top:1px solid var(--line); display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:40px; align-items:center; }
@@ -172,12 +178,12 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
 <section class="drop" id="drop">
 <h2>First drop</h2>
 <ul class="cards">
-<li class="card"><div class="art"><img src="img/dial-sticker.webp" width="720" height="720" alt="The round dial sticker on the corner of a laptop" decoding="async"></div><h3>Dial sticker</h3><p>Kiss-cut vinyl, 3 or 4 in</p></li>
-<li class="card"><div class="art"><img src="img/business-in-the-front.webp" width="720" height="720" alt="Back of a washed charcoal tee: the dial over the words Agents in the back" loading="lazy" decoding="async"></div><h3>Business in the front</h3><p>Comfort Colors tee, printed front and back</p></li>
-<li class="card"><div class="art"><img src="img/dial-full-zip.webp" width="720" height="720" alt="Black full-zip hoodie with the dial embroidered on the left chest" loading="lazy" decoding="async"></div><h3>Dial full-zip</h3><p>Gildan full-zip, embroidered dial</p></li>
-<li class="card"><div class="art"><img src="img/engraved-mug.webp" width="720" height="720" alt="Black insulated mug with the dial laser engraved in bare steel" loading="lazy" decoding="async"></div><h3>Engraved mug</h3><p>Insulated, 15 oz, with lid</p></li>
+<li class="card"><a href="https://gnomon-loop.printify.me/product/36037151"><div class="art"><img src="img/dial-sticker.webp" width="720" height="720" alt="The round dial sticker on the corner of a laptop" decoding="async"></div><h3>Dial sticker</h3><p>Kiss-cut vinyl, 3 or 4 in</p></a></li>
+<li class="card"><a href="https://gnomon-loop.printify.me/product/36037213"><div class="art"><img src="img/business-in-the-front.webp" width="720" height="720" alt="Back of a washed charcoal tee: the dial over the words Agents in the back" loading="lazy" decoding="async"></div><h3>Business in the front</h3><p>Comfort Colors tee, printed front and back</p></a></li>
+<li class="card"><a href="https://gnomon-loop.printify.me/product/36037223"><div class="art"><img src="img/dial-full-zip.webp" width="720" height="720" alt="Black full-zip hoodie with the dial embroidered on the left chest" loading="lazy" decoding="async"></div><h3>Dial full-zip</h3><p>Gildan full-zip, embroidered dial</p></a></li>
+<li class="card"><a href="https://gnomon-loop.printify.me/product/36037245"><div class="art"><img src="img/engraved-mug.webp" width="720" height="720" alt="Black insulated mug with the dial laser engraved in bare steel" loading="lazy" decoding="async"></div><h3>Engraved mug</h3><p>Insulated, 15 oz, with lid</p></a></li>
 </ul>
-<p class="soon">In the works. <a href="mailto:hello@gnomonloop.com?subject=First%20drop">Tell me when it's out</a></p>
+<p class="soon">Made to order, one at a time. <a href="mailto:hello@gnomonloop.com?subject=Next%20drop">Tell me about the next drop</a></p>
 </section>
 
 <section class="band">
