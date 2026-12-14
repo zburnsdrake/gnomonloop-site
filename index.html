@@ -114,6 +114,14 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
 @media (prefers-reduced-motion: reduce) { .st { fill:#8C877C; } .st.gate { fill:#E2B456; } }
 .drop { padding-top:88px; }
 .drop h2, .band h2 { font-size:28px; }
+.bundles { padding-top:56px; }
+.bundle-list { list-style:none; padding:0; margin:24px 0 0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px; }
+.bundle a { display:block; height:100%; padding:20px 22px; border:1px solid #2A2D3A; border-radius:14px; color:inherit; }
+.bundle h3 { font-size:21px; margin:0; } .bundle p { margin:6px 0 0; font-size:15px; }
+.bundle .from { color:var(--cream); margin-top:12px; }
+.bundle a:hover, .bundle a:focus-visible { border-color:var(--gold); } .bundle a:hover h3 { color:var(--gold); }
+.bundle a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
+@media (max-width:820px) { .bundle-list { grid-template-columns:1fr; } }
 .cards { list-style:none; padding:0; margin:28px 0 0; display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:18px; }
 .card .art { border-radius:14px; aspect-ratio:1 / 1; overflow:hidden; background:#E7E2D7; }
 .card img { display:block; width:100%; height:100%; object-fit:cover; mix-blend-mode:multiply; }
@@ -221,6 +229,10 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
 <li class="card"><a href="/products/engraved-mug.html"><div class="art"><img src="img/engraved-mug.webp" width="720" height="720" alt="Black insulated mug with the dial laser engraved in bare steel" loading="lazy" decoding="async"></div><h3>Engraved mug</h3><p>Insulated, 15 oz, with lid</p></a></li>
 </ul>
 <p class="soon">Made to order, one at a time. <a href="mailto:hello@gnomonloop.com?subject=Next%20drop">Tell me about the next drop</a></p>
+</section>
+<section class="bundles" id="bundles">
+<h2>Bundles</h2>
+<ul class="bundle-list"><li class="bundle"><a href="https://pay.gnomonloop.com/bundle/uniform"><h3>Uniform</h3><p>Business in the front tee and the Dial full-zip.</p><p class="from">From $105.00 · ships free</p></a></li><li class="bundle"><a href="https://pay.gnomonloop.com/bundle/whole-loop"><h3>Whole loop</h3><p>The tee, the full-zip, the engraved mug and a dial sticker.</p><p class="from">From $169.00 · ships free</p></a></li><li class="bundle"><a href="https://pay.gnomonloop.com/bundle/starter"><h3>Starter</h3><p>The tee, a dial sticker and a Not vibes. Loops. sticker.</p><p class="from">From $48.52 · ships free</p></a></li></ul>
 </section>
 
 <section class="band">

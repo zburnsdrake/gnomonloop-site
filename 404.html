@@ -31,6 +31,16 @@ h1, h2, h3 { font-family:Cardo, Georgia, serif; font-weight:400; color:var(--cre
 footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px; display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:15px; }
 @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
 </style>
+<style>
+.say { display:flex; align-items:flex-end; gap:20px; margin-top:36px; }
+.say .gnome { flex:0 0 auto; width:150px; height:auto; }
+.bubble { position:relative; border:1px solid #2A2D3A; border-radius:16px; padding:16px 20px; max-width:440px; margin-bottom:56px; }
+.bubble p { margin:0; color:var(--cream); font:400 21px/1.4 Cardo, serif; }
+.bubble::before { content:""; position:absolute; left:-9px; bottom:22px; width:16px; height:16px;
+  background:var(--ink); border-left:1px solid #2A2D3A; border-bottom:1px solid #2A2D3A; transform:rotate(45deg); }
+.bubble .by { margin-top:8px; font:14px Inter, sans-serif; color:var(--muted); }
+@media (max-width:560px) { .say .gnome { width:96px; } .bubble p { font-size:18px; } .bubble { margin-bottom:40px; } }
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -80,7 +90,8 @@ pre .g { color:var(--gold); }
 </style>
 <section class="top">
 <h1>Off the loop.</h1>
-<p class="def">Nothing lives at this address. Try <a href="/#drop">the first drop</a> or <a href="/loop.html">the loop</a>.</p>
+<div class="say"><img class="gnome" src="/img/gnome/gnome-02-error.webp" srcset="/img/gnome/gnome-02-error-sm.webp 200w, /img/gnome/gnome-02-error.webp 300w" sizes="(max-width:560px) 96px, 150px" width="300" height="489" alt="The Gnomon Loop gnome, scratching his head over a tangle of rope"><div class="bubble"><p>I lost the thread on this one. Nothing lives at this address.</p><p class="by">the loop</p></div></div>
+<p class="def">Try <a href="/#drop">the first drop</a> or <a href="/loop.html">see how the loop runs</a>.</p>
 </section>
 <footer>
 <span><a href="/">← Gnomon Loop</a></span>
