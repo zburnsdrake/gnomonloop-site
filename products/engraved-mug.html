@@ -65,7 +65,7 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
   "priceCurrency": "USD",
   "availability": "https://schema.org/InStock",
   "itemCondition": "https://schema.org/NewCondition",
-  "url": "https://shop.gnomonloop.com/product/36037245",
+  "url": "https://gnomonloop.com/products/engraved-mug.html",
   "seller": {
    "@type": "Organization",
    "name": "Gnomon Loop",
@@ -94,6 +94,16 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
 .info ul { margin:8px 0 0; padding-left:18px; font-size:15px; }
 .info li::marker { color:var(--gold); }
 @media (max-width:820px) { .prod { grid-template-columns:1fr; gap:32px; padding-top:16px; } .info { position:static; } }
+</style>
+<style>
+.pick { margin-top:24px; }
+.unavail { display:none; color:var(--gold); margin:20px 0 0; }
+.unavail:target { display:block; }
+.pick p.k { margin:14px 0 6px; color:var(--cream); font-size:15px; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; }
+.chip { display:inline-block; min-width:52px; text-align:center; padding:8px 14px; border:1px solid #2A2D3A; border-radius:999px; color:var(--cream); font-size:15px; }
+.chip:hover, .chip:focus-visible { border-color:var(--gold); color:var(--gold); }
+.chip:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
 </style>
 </head>
 <body>
@@ -136,8 +146,9 @@ footer { border-top:1px solid var(--line); margin-top:96px; padding:32px 0 48px;
 <p class="price">$59.99</p>
 <p class="lede">Laser engraved into the steel: the dial on one side, BUSINESS ∞ IN THE LOOP on the other. Nothing to peel or fade, and the first coffee stays warm through the morning stand-up.</p>
 <p class="opts">Black or Dark Gray, 15 oz</p>
-<a class="buy" href="https://shop.gnomonloop.com/product/36037245">Buy</a>
-<p class="note">Made to order. Checkout and shipping run through our print partner, Printify.</p>
+<p class="unavail" id="unavailable">That one is sold out right now. Try another size or color.</p>
+<div class="pick"><p class="k">Color</p><div class="chips"><a class="chip" href="https://pay.gnomonloop.com/add/engraved-mug?color=Black">Black</a><a class="chip" href="https://pay.gnomonloop.com/add/engraved-mug?color=Dark+Gray">Dark Gray</a></div></div>
+<p class="note">Pick one to add it to your bag. Made to order; secure checkout by Stripe. Bundles ship free.</p>
 <h2>Details</h2>
 <ul><li>15 oz, double-wall insulated stainless steel</li><li>Powder-coated finish, laser engraved</li><li>C handle, lid included</li><li>Black or Dark Gray</li><li>Steel body from Vietnam, engraved in the US</li></ul>
 <h2>Care</h2>
