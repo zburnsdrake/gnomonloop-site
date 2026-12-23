@@ -86,6 +86,22 @@ pre .g { color:var(--gold); }
 .steps li::before { content:counter(s); color:var(--muted); font-size:14px; }
 .steps b { font-family:Cardo, Georgia, serif; font-weight:400; font-size:24px; color:var(--cream); }
 .steps .gate b { color:var(--gold); }
+.dial { margin:40px 0 0; max-width:640px; }
+.dial svg { display:block; width:100%; height:auto; }
+.dial text { font-family:Cardo, Georgia, serif; font-size:15px; fill:var(--cream); }
+.dial .you text { fill:var(--gold); }
+.gl { fill:none; stroke:var(--cream); stroke-width:4.8; stroke-linejoin:round; stroke-linecap:round; }
+.gl .f { fill:var(--cream); stroke:none; }
+.you .gl { stroke:var(--gold); }
+.you .gl .f { fill:var(--gold); }
+.dial .you .s { font-style:italic; font-size:14px; }
+.st { animation:lit .5s ease-out calc(.3s + var(--i) * .3s) both; }
+@keyframes lit { from { opacity:.15; } }
+.steps .mid::before { content:""; width:9px; height:9px; border-radius:50%; background:var(--gold); align-self:center; }
+.name { max-width:760px; margin:64px 0 0; }
+.name h2 { font-size:32px; line-height:1.2; }
+.name p { margin:14px 0 0; max-width:640px; }
+.name + pre { margin-top:64px; max-width:760px; }
 .top .def { margin:22px 0 0; max-width:640px; font-size:19px; line-height:1.6; }
 .top dfn { font-style:normal; color:var(--cream); }
 .loglist li { scroll-margin-top:24px; } .loglist a.d:hover { color:var(--cream); } .loglist li:target { background:var(--ink2); }
@@ -95,11 +111,32 @@ pre .g { color:var(--gold); }
 <section class="top">
 <h1>The loop</h1>
 <p class="def"><dfn>Business in the loop</dfn> is a way of running work: agents take the repeat steps of a loop, and the person whose business it is stays in it to set direction and approve what ships. It riffs on human in the loop. Gnomon Loop runs this way, in public.</p>
-<pre><span class="k">loop </span>   gnomon
-<span class="k">gate </span>   <span class="g">human</span>      <span class="k"># nothing ships without a yes</span>
-<span class="k">steps</span>   spot → design → <span class="g">approve</span> → launch → run → learn
-<span class="k">log  </span>   public</pre>
 </section>
+<figure class="dial"><svg viewBox="-152 -126 350 252" role="img" aria-label="The Gnomon Loop dial with its parts named. Six stations around the ring, clockwise from the top: spot, design, approve, launch, run, learn. The gold point in the middle is the center, and that’s you.">
+<circle r="96" fill="none" stroke="#F5F1E8" stroke-width="3"/>
+<line x1="0" y1="-83" x2="0" y2="-96" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="41.5" y1="-71.88" x2="48" y2="-83.14" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="71.88" y1="-41.5" x2="83.14" y2="-48" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="83" y1="-0" x2="96" y2="-0" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="71.88" y1="41.5" x2="83.14" y2="48" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="41.5" y1="71.88" x2="48" y2="83.14" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="0" y1="83" x2="0" y2="96" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="-41.5" y1="71.88" x2="-48" y2="83.14" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="-71.88" y1="41.5" x2="-83.14" y2="48" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="-83" y1="0" x2="-96" y2="0" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="-71.88" y1="-41.5" x2="-83.14" y2="-48" stroke="#F5F1E8" stroke-width="2"/>
+<line x1="-41.5" y1="-71.88" x2="-48" y2="-83.14" stroke="#F5F1E8" stroke-width="2"/>
+<circle r="59.33" fill="none" stroke="#F5F1E8" stroke-width="1.8"/>
+<polygon points="41,-71.01 16.49,-16.65 6.18,-22.6" fill="#F5F1E8"/>
+<polygon points="-41,71.01 -16.49,16.65 -6.18,22.6" fill="#F5F1E8"/>
+<circle r="14.01" fill="none" stroke="#F5F1E8" stroke-width="2.4"/>
+<g class="st" style="--i:0"><polygon points="0,-67.36 6.02,-59.33 0,-51.3 -6.02,-59.33" fill="#F5F1E8"/><g class="gl" transform="translate(-23.6 -118.6) scale(0.2344)"><path d="M10 14H54L32 54ZM12 30H52"/></g><text x="-5.1" y="-106">Spot</text></g>
+<g class="st" style="--i:1"><polygon points="51.38,-37.7 57.4,-29.67 51.38,-21.64 45.36,-29.67" fill="#F5F1E8"/><g class="gl" transform="translate(93.0 -62.6) scale(0.2344)"><path d="M32 10L54 50H10ZM12 38H52"/></g><text x="111.5" y="-50">Design</text></g>
+<g class="st" style="--i:2"><polygon points="51.38,21.63 57.4,29.66 51.38,37.69 45.36,29.66" fill="#F5F1E8"/><g class="gl" transform="translate(93.0 47.4) scale(0.2344)"><circle cx="32" cy="32" r="22"/><path d="M10 32H54"/></g><text x="111.5" y="60">Approve</text></g>
+<g class="st" style="--i:3"><polygon points="0,51.3 6.02,59.33 0,67.36 -6.02,59.33" fill="#F5F1E8"/><g class="gl" transform="translate(-32.9 106.4) scale(0.2344)"><path d="M32 10L54 50H10Z"/></g><text x="-14.4" y="119">Launch</text></g>
+<g class="st" style="--i:4"><polygon points="-51.38,21.64 -45.36,29.67 -51.38,37.7 -57.4,29.67" fill="#F5F1E8"/><g class="gl" transform="translate(-140.2 47.4) scale(0.2344)"><path d="M10 14H54L32 54Z"/></g><text x="-121.7" y="60">Run</text></g>
+<g class="st" style="--i:5"><polygon points="-51.38,-37.7 -45.36,-29.67 -51.38,-21.64 -57.4,-29.67" fill="#F5F1E8"/><g class="gl" transform="translate(-149.3 -62.6) scale(0.2344)"><path d="M32 14A20 20 0 1 0 49.3 24M47.7 32.9L49.3 24L57.8 27.1"/><circle class="f" cx="32" cy="14" r="3.5"/></g><text x="-130.8" y="-50">Learn</text></g>
+<g class="st you" style="--i:6.6"><circle r="7.49" fill="#E2B456"/><path d="M19 0H79M100 0H110" stroke="#E2B456" stroke-width="1.2"/><g class="gl" transform="translate(115.0 -13.6) scale(0.2344)"><circle cx="32" cy="32" r="22"/><circle class="f" cx="32" cy="32" r="5"/></g><text x="133.5" y="-1">Center</text><text class="s" x="133.5" y="15">that’s you</text></g></svg></figure>
 <ol class="steps">
 <li><b>Spot</b><span>Agents watch what builders are talking about.</span></li>
 <li><b>Design</b><span>Concepts drawn from the brand rules and the tagline bank.</span></li>
@@ -107,7 +144,17 @@ pre .g { color:var(--gold); }
 <li><b>Launch</b><span>Products, mockups and listings go live.</span></li>
 <li><b>Run</b><span>Orders, shipping and returns, watched around the clock.</span></li>
 <li><b>Learn</b><span>Sales feed the next turn.</span></li>
+<li class="gate mid"><b>Center</b><span>That’s you. The work goes around. You’re the point it turns on.</span></li>
 </ol>
+<section class="name">
+<h2>The name</h2>
+<p>A gnomon (say NO-mon) is the part of a sundial that stands still while its shadow tells the time. In geometry, it’s the piece you add to a shape to grow it into a bigger copy of itself.</p>
+<p>One holds still, one makes it grow. In a loop, that’s the person in the middle.</p>
+</section>
+<pre><span class="k">loop </span>   gnomon
+<span class="k">gate </span>   <span class="g">human</span>      <span class="k"># nothing ships without a yes</span>
+<span class="k">steps</span>   spot → design → <span class="g">approve</span> → launch → run → learn
+<span class="k">log  </span>   public</pre>
 <ol class="loglist"><li id="2026-12-12-mark"><a class="d" href="#2026-12-12-mark"><time datetime="2026-12-12">2026-12-12</time></a><span class="t">mark</span><span>the dial, every ring one φ step in</span></li>
 <li id="2026-12-12-drop-01"><a class="d" href="#2026-12-12-drop-01"><time datetime="2026-12-12">2026-12-12</time></a><span class="t">drop 01</span><span>sticker · tee · full-zip · mug, designed</span></li>
 <li id="2026-12-12-site"><a class="d" href="#2026-12-12-site"><time datetime="2026-12-12">2026-12-12</time></a><span class="t">site</span><span>gnomonloop.com goes live</span></li>
@@ -116,7 +163,8 @@ pre .g { color:var(--gold); }
 <li id="2026-12-18-drop-02"><a class="d" href="#2026-12-18-drop-02"><time datetime="2026-12-18">2026-12-18</time></a><span class="t">drop 02</span><span>women's boxy tee · crewneck · tote · journal, on sale</span></li>
 <li id="2026-12-18-bundles"><a class="d" href="#2026-12-18-bundles"><time datetime="2026-12-18">2026-12-18</time></a><span class="t">bundles</span><span>desk set · weekend, from the second drop</span></li>
 <li id="2026-12-19-desk"><a class="d" href="#2026-12-19-desk"><time datetime="2026-12-19">2026-12-19</time></a><span class="t">desk</span><span>six desk mats, each a mouse pad or a desk mat: two Gnomon rugs, One Ratio, and three fractals (Apollonian gasket, Seahorse parade, Dionysian attractor)</span></li>
-<li id="2026-12-19-bundles"><a class="d" href="#2026-12-19-bundles"><time datetime="2026-12-19">2026-12-19</time></a><span class="t">bundles</span><span>the Desk set adds a desk mat or mouse pad in any of the six designs</span></li></ol>
+<li id="2026-12-19-bundles"><a class="d" href="#2026-12-19-bundles"><time datetime="2026-12-19">2026-12-19</time></a><span class="t">bundles</span><span>the Desk set adds a desk mat or mouse pad in any of the six designs</span></li>
+<li id="2026-12-22-loop"><a class="d" href="#2026-12-22-loop"><time datetime="2026-12-22">2026-12-22</time></a><span class="t">loop</span><span>the dial gets its labels, and the center is you</span></li></ol>
 <footer>
 <span><a href="/">← The first drop</a></span>
 <span>An ORX Design studio · <a href="mailto:hello@gnomonloop.com">hello@gnomonloop.com</a></span>
